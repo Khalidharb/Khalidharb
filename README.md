@@ -66,15 +66,26 @@ I use engineering fluency to make better product and design decisions—not to s
 
 <table>
   <tr>
-    <td valign="top">
-      <strong>Product & UX case studies</strong><br />
-      Selected work across digital products, interfaces, dashboards, and experience design.<br /><br />
-      <a href="https://www.behance.net/khalidharb">Explore public case studies on Behance →</a>
+    <td width="50%" valign="top">
+      <strong>UX Process OS</strong><br />
+      A bilingual product-design workspace for projects, process stages, structured deliverables, and progress.<br /><br />
+      <code>Product Design</code> · <code>UX Architecture</code> · <code>Dashboard</code><br /><br />
+      <a href="https://github.com/Khalidharb/ux-process-platform">View case study →</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>App Foundation</strong><br />
+      A reusable design-system and frontend foundation for scalable, bilingual product interfaces.<br /><br />
+      <code>Design Systems</code> · <code>RTL/LTR</code> · <code>Frontend</code><br /><br />
+      <a href="https://github.com/Khalidharb/app-foundation-showcase">View case study →</a>
     </td>
   </tr>
 </table>
 
-> Public technical case studies are being prepared as documentation-first repositories that protect proprietary source code and confidential product details.
+<p align="center">
+  <a href="https://www.behance.net/khalidharb">Explore additional product and UX work on Behance →</a>
+</p>
+
+> These public case studies contain non-confidential documentation and sanitized visuals only. All production source code remains private.
 
 ## How I work
 
