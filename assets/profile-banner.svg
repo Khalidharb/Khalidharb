@@ -1,0 +1,70 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Khaled Harb — Sr. Product Designer and Product Owner</title>
+  <desc id="description">A premium dark product-system banner with a green accent, structured grid, connected nodes, and the words AI Products, Product Design, and Intelligent Interfaces.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="72" y1="28" x2="1125" y2="348" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A17" />
+      <stop offset="0.52" stop-color="#0A1110" />
+      <stop offset="1" stop-color="#07100C" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00FF6F" />
+      <stop offset="1" stop-color="#00FF6F" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="signal" cx="0" cy="0" r="1" gradientTransform="translate(1010 176) rotate(180) scale(252 252)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00FF6F" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#00FF6F" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#85A594" stroke-opacity="0.075" stroke-width="1" />
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#background)" />
+  <rect width="1200" height="360" rx="24" fill="url(#grid)" />
+  <rect width="1200" height="360" rx="24" fill="url(#signal)" />
+  <rect x="1" y="1" width="1198" height="358" rx="23" stroke="#A2C5B2" stroke-opacity="0.15" stroke-width="2" />
+
+  <g opacity="0.7">
+    <path d="M868 102L970 66L1074 121L1110 223L1012 294L900 261L846 173L868 102Z" stroke="#00FF6F" stroke-opacity="0.28" stroke-width="1.5" />
+    <path d="M868 102L1012 176M970 66L1012 176M1074 121L1012 176M1110 223L1012 176M1012 294L1012 176M900 261L1012 176M846 173L1012 176" stroke="#8AAE9B" stroke-opacity="0.23" stroke-width="1.2" />
+    <path d="M868 102L1074 121M970 66L1110 223M846 173L1012 294M900 261L1110 223" stroke="#8AAE9B" stroke-opacity="0.11" stroke-width="1" />
+
+    <circle cx="868" cy="102" r="7" fill="#0C1712" stroke="#00FF6F" stroke-opacity="0.75" stroke-width="2" />
+    <circle cx="970" cy="66" r="5" fill="#00FF6F" fill-opacity="0.6" />
+    <circle cx="1074" cy="121" r="6" fill="#0C1712" stroke="#00FF6F" stroke-opacity="0.62" stroke-width="2" />
+    <circle cx="1110" cy="223" r="5" fill="#00FF6F" fill-opacity="0.5" />
+    <circle cx="1012" cy="294" r="6" fill="#0C1712" stroke="#00FF6F" stroke-opacity="0.55" stroke-width="2" />
+    <circle cx="900" cy="261" r="5" fill="#00FF6F" fill-opacity="0.45" />
+    <circle cx="846" cy="173" r="6" fill="#0C1712" stroke="#00FF6F" stroke-opacity="0.6" stroke-width="2" />
+    <circle cx="1012" cy="176" r="10" fill="#00FF6F" filter="url(#glow)" />
+    <circle cx="1012" cy="176" r="25" stroke="#00FF6F" stroke-opacity="0.17" />
+    <circle cx="1012" cy="176" r="47" stroke="#00FF6F" stroke-opacity="0.09" />
+  </g>
+
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <rect x="72" y="56" width="11" height="11" rx="2.5" fill="#00FF6F" />
+    <text x="98" y="66" fill="#9CB4A7" font-size="15" font-weight="600" letter-spacing="2.2">DESIGNING INTELLIGENT PRODUCTS</text>
+
+    <text x="72" y="158" fill="#F4FAF7" font-size="64" font-weight="730" letter-spacing="-2.2">Khaled Harb</text>
+    <text x="74" y="204" fill="#D2DED8" font-size="25" font-weight="500" letter-spacing="0.15">Sr. Product Designer &amp; Product Owner</text>
+
+    <rect x="72" y="238" width="340" height="2" fill="url(#accentLine)" />
+
+    <text x="74" y="281" fill="#9CB4A7" font-size="17" font-weight="520" letter-spacing="0.6">AI PRODUCTS</text>
+    <circle cx="203" cy="275" r="2.5" fill="#00FF6F" />
+    <text x="222" y="281" fill="#9CB4A7" font-size="17" font-weight="520" letter-spacing="0.6">PRODUCT DESIGN</text>
+    <circle cx="391" cy="275" r="2.5" fill="#00FF6F" />
+    <text x="410" y="281" fill="#9CB4A7" font-size="17" font-weight="520" letter-spacing="0.6">INTELLIGENT INTERFACES</text>
+  </g>
+
+  <path d="M0 344H1200" stroke="#00FF6F" stroke-opacity="0.35" stroke-width="2" />
+</svg>
